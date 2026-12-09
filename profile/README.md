@@ -46,8 +46,6 @@ The components can also be reused in other applications. Demos: [edirom-web-comp
 
 </details>
 
-<br>
-
 <details>
 <summary><b>Carl-Maria-von-Weber-Gesamtausgabe (WeGA)</b></summary>
 
@@ -55,8 +53,6 @@ The components can also be reused in other applications. Demos: [edirom-web-comp
 - [WeGA-ODD](https://github.com/Edirom/WeGA-ODD)
 
 </details>
-
-<br>
 
 <details>
 <summary><b>Tools</b></summary>
@@ -70,16 +66,12 @@ The components can also be reused in other applications. Demos: [edirom-web-comp
 
 </details>
 
-<br>
-
 <details>
 <summary><b>Bargheer Fiedellieder</b> – digital edition</summary>
 
 - [Bargheer-Edition](https://github.com/Edirom/Bargheer-Edition), [Bargheer-EdiromOnline](https://github.com/Edirom/Bargheer-EdiromOnline)
 
 </details>
-
-<br>
 
 <details>
 <summary><b>MEI Garage / TEI Garage</b> – conversion and validation of encodings</summary>
@@ -91,16 +83,12 @@ The components can also be reused in other applications. Demos: [edirom-web-comp
 
 </details>
 
-<br>
-
 <details>
 <summary><b>MerMEId</b> – metadata editor for MEI</summary>
 
 - [MerMEId](https://github.com/Edirom/MerMEId)
 
 </details>
-
-<br>
 
 <details>
 <summary><b>Edirom Summer School</b> – website and course material</summary>
@@ -111,8 +99,6 @@ The components can also be reused in other applications. Demos: [edirom-web-comp
 
 </details>
 
-<br>
-
 <details>
 <summary><b>ViFE</b> – websites, infrastructure and publications</summary>
 
@@ -121,8 +107,6 @@ The components can also be reused in other applications. Demos: [edirom-web-comp
 - publications: [Festschrift-Veit](https://github.com/Edirom/Festschrift-Veit)
 
 </details>
-
-<br>
 
 <details>
 <summary><b>Older repositories</b> – no longer actively developed</summary>
